@@ -1,0 +1,124 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* === Morbit Logo Palette === */
+  /* Logo bg: #4b47a0  Ring: #d0c8f0  White: #ffffff */
+
+  --bg: #1a1740;              /* deep indigo — darkest bg */
+  --surface: #22205a;         /* sidebar & nav surface */
+  --surface2: #2d2a6e;        /* card / section bg */
+  --surface3: #3a3680;        /* hover surface */
+  --border: rgba(208, 200, 240, 0.12);
+  --border-md: rgba(208, 200, 240, 0.22);
+  --border-bright: rgba(208, 200, 240, 0.38);
+  --text: #eeeaf8;            /* near-white with lavender tint */
+  --text-muted: #9590c4;      /* muted lavender */
+  --text-dim: #4a4580;        /* very dim indigo */
+  --accent: #7b72d0;          /* logo primary purple */
+  --accent-bright: #a89eed;   /* brighter lavender for highlights */
+  --gold: #c9a055;
+  --green: #4caf7d;
+  --red: #e05c4b;
+  --blue: #6e8ff5;
+  --purple: #7b72d0;          /* = accent, logo purple */
+  --amber: #e8a442;
+  --pink: #d068a0;
+  --teal: #3ecfcf;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-xs: 6px;
+  --sidebar-w: 252px;
+  --right-w: 220px;
+  --nav-h: 60px;
+  --dark: #090817;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 3px;
+  background: var(--border-bright);
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  cursor: pointer;
+  border: none;
+  transition: transform 0.15s;
+}
+
+input[type='range']::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-bright);
+  border-radius: 2px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+}
